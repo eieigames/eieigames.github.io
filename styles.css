@@ -355,6 +355,17 @@ body::after {
     font-size: 1.08rem;
 }
 
+.privacy-policy a {
+    color: var(--green-soft);
+    overflow-wrap: anywhere;
+    text-underline-offset: 0.24em;
+}
+
+.privacy-policy a:hover,
+.privacy-policy a:focus-visible {
+    color: var(--green-bright);
+}
+
 .game-detail section {
     margin-top: 2rem;
 }
